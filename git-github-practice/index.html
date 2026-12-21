@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Task Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <p class="eyebrow">GIT & GITHUB PRACTICE</p>
+      <h1>My Task Tracker</h1>
+      <p class="subtitle">A small project for your version-control journey.</p>
+    </header>
+
+    <form id="task-form">
+      <label class="sr-only" for="task-input">New task</label>
+      <input id="task-input" type="text" placeholder="What do you need to do?" autocomplete="off">
+      <button type="submit">Add task</button>
+    </form>
+
+    <section class="summary" aria-live="polite">
+      <span id="task-count">0 tasks</span>
+      <span id="completed-count">0 completed</span>
+    </section>
+
+    <ul id="task-list" aria-label="Tasks">
+      <li class="empty">No tasks yet. Add your first task above!</li>
+    </ul>
+
+    <footer>Built for practising Git, commits, branches and pull requests.</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
